@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Md Fahad Islam Dipta | Resume</title>
+<meta name="description" content="Resume of Md Fahad Islam Dipta, machine learning engineer. Evolutionary optimization, generative modeling, linear attention and computer vision.">
+<style>
+:root{--ink:#1b2430;--soft:#55606e;--line:#d5dbe2;--accent:#1f4e79;--bg:#fff;color-scheme:light dark}
+@media (prefers-color-scheme:dark){:root{--ink:#e6eaef;--soft:#a3adb9;--line:#333d49;--accent:#8fbbe6;--bg:#12171d}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:1rem/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+main{max-width:48rem;margin:0 auto;padding:3rem 1.25rem 4rem}
+h1{font-size:clamp(1.7rem,5vw,2.3rem);line-height:1.2;margin:0 0 .4rem}
+h2{font-size:1.1rem;color:var(--accent);margin:2.2rem 0 .7rem;padding-bottom:.35rem;border-bottom:1px solid var(--line)}
+a{color:var(--accent)}
+p{margin:.4rem 0}
+.contact{color:var(--soft);display:flex;flex-wrap:wrap;gap:.2rem 1.2rem}
+.button{display:inline-block;margin-top:1.1rem;padding:.6rem 1.1rem;border-radius:.4rem;background:var(--accent);color:var(--bg);text-decoration:none;font-weight:600}
+.role{display:flex;flex-wrap:wrap;justify-content:space-between;gap:0 1rem;margin-top:1rem}
+.item{margin-top:1rem}
+#skills p{margin-top:.4rem}
+time{color:var(--soft);white-space:nowrap}
+ul{margin:.3rem 0 0;padding-left:1.2rem}
+li{margin:.3rem 0}
+@media print{.button{display:none}main{padding:0}}
+</style>
+</head>
+<body>
+<main>
+<header>
+<h1>Md Fahad Islam Dipta</h1>
+<div class="contact"><span>Dhaka, Bangladesh</span><a href="mailto:islamfahad312@gmail.com">islamfahad312@gmail.com</a><a href="https://www.linkedin.com/in/fahad-islam-dipta-9b5b7429b">LinkedIn</a><a href="https://github.com/islamfahad312-dotcom">GitHub</a></div>
+<a class="button" href="Fahad_Dipta_Resume.pdf">Open the PDF</a>
+</header>
+<section><h2>Professional summary</h2>
+<p class="text">Machine learning engineer with a research background in evolutionary optimization, generative modeling, linear attention and applied computer vision. Designed a surrogate-assisted genetic-algorithm framework for constrained ship hull generation, with a custom mutation-and-repair operator validated on hull and airfoil case studies and 17 surrogate regression models benchmarked for resistance and stability prediction. Built GNN-CVAE and reinforcement-learning models that generate hull geometry from limited data, and am developing EigenLM, a memory-augmented linear-attention language model prototype. Led the software team for an autonomous underwater vehicle, building perception pipelines for object detection, sensor fusion and edge inference. Comfortable across the ML lifecycle, including data pipelines, model training, evaluation and deployment on constrained hardware, with a low-compute, efficiency-first approach to model design.</p>
+</section>
+<section id="skills"><h2>Technical skills</h2>
+<p class="item"><strong>Machine Learning: </strong>Genetic Algorithms (PyGAD), Evolutionary Computation, Surrogate Modeling, Natural Language Processing Machine learning models (Regression-classification), YOLO object detection, Deep Neural Network, Graph Neural Network,.</p>
+<p class="item"><strong>Languages: </strong>Python, C/C++, C#, MATLAB, Fortran</p>
+<p class="item"><strong>Model Deployment &amp; Optimization: </strong>TensorRT inference optimization (pycuda/tensorrt),deployment on Jetson Orin edge hardware</p>
+<p class="item"><strong>Computer Vision: </strong>OpenCV, blurry image Detection, Image Segmentation (LAB/HSV), Optical Flow, Contour-Based Tracking</p>
+<p class="item"><strong>Systems &amp; Robotics: </strong>ROS 2 (Humble), MPC &amp; PID Control.</p>
+<p class="item"><strong>Tools &amp; Platforms: </strong>Maxsurf, Ansys, VS Code, Linux/WSL2, Rhino 3D, AutoCAD, Excel, MongoDB, AWS, CI/CD pipeline, MLops, Fast API.</p>
+</section>
+<section><h2>Experience</h2>
+<p class="role"><span><strong>Software Team Lead</strong>  —  Team Black Pearl (AUV Research Group), BUET</span><time>Oct 2025 – Present</time></p>
+<ul>
+<li>Lead a multidisciplinary software team architecting perception, navigation and control systems for an autonomous underwater vehicle competing in international robotics competitions.</li>
+<li>Designed the AUV&#x27;s end-to-end software architecture spanning hardware drivers, perception, state estimation, control and mission logic, deployed on a Jetson Orin Nano Super running ROS 2 Humble.</li>
+<li>Built a computer vision perception pipeline combining YOLOv8 object detection,and optical-flow motion estimation; developed an OpenCV gate-detection module using LAB/HSV color segmentation for reliable object recognition under variable lighting and turbidity.</li>
+<li>Migrated CV inference from CPU-bound cv2.dnn to TensorRT-optimized .engine models on Jetson Orin, cutting latency for real-time detection on constrained edge hardware.</li>
+</ul>
+</section>
+<section><h2>Projects</h2>
+<p class="role"><span><strong>Shuttle Position Detection System</strong>  —  Python, OpenCV</span><time>Dec 2025</time></p>
+<ul>
+<li>Built a computer vision pipeline to detect and track a badminton shuttlecock across video frames using filtering, thresholding, and contour-based tracking, with bounding-box trajectory visualization and validation against ground-truth frames.</li>
+</ul>
+<p class="role"><span><strong>2D Mesh Generation and Quality Analysis Tool</strong>  —  C++</span><time>May – Jul 2025</time></p>
+<ul>
+<li>Developed a structured 2D mesh generator producing quadrilateral/triangular elements for FEM/CFD preprocessing, with automated aspect-ratio-based mesh quality classification and validation checks.</li>
+</ul>
+</section>
+<section><h2>Research</h2>
+<p class="role"><span><strong>1.Surrogate-Assisted GA Framework for Constrained Ship Hull Generation</strong>  —  Undergraduate Thesis —Under Review:Q1 journal.</span><time></time></p>
+<ul>
+<li>Designed a 63-gene parametric chromosome with PCHIP interpolation and three geometric fairness constraints for high-dimensional hull surface generation.</li>
+<li>Introduced a Repair-Based Exponential Mutation (RBEM) operator to preserve feasibility of candidate hull geometries under naval architectural constraints.</li>
+<li>Benchmarked 17 surrogate regression models for fitness approximation, selecting a Gaussian Process Regressor (Matérn kernel), and validated generative diversity across 10 independent runs, exporting results to DXF/Rhino 3DM for CAD and manufacturing workflows.</li>
+</ul>
+<p class="item"><strong>2.Project Eigen: sliding window with novel memory architectural Model Prototype</strong>- In progress</p>
+<ul>
+<li>Designed a sliding window architecture with novel memory layer with lower computation o(n) compared to traditional transformer models o(n<sup>2</sup>).</li>
+<li>Initial result is satisfying as the new architecture almost caught transformer on OPENWEB TEXT dataset loss.</li>
+</ul>
+<p class="item"><strong>3.Hull generation with novel deep learning models</strong></p>
+<ul>
+<li>MakeHull: GNN-CVAE generating 3D hulls from L, B, T, displacement and LCB using only two parent hulls (first author, in submission).</li>
+<li>HullGNN: reinforcement-learning self-improvement loop (REINFORCE, elite buffer) optimized against a wave-resistance evaluator.</li>
+</ul>
+<p class="item"><strong>4. Resistance prediction of hull: Dimensional and non-dimensional feature impact on machine learning</strong></p>
+<ul>
+<li>Benchmarked regressors (BayesSearchCV; GPR-Matérn selected) for resistance and GM on 40 unseen real hulls vs Holtrop–Mennen.</li>
+<li>Compared dimensional vs non-dimensional features with SHAP; manuscript under revision for a Springer journal.</li>
+</ul>
+<p class="item"><strong>5 A novel linear attention model (in progress)- </strong></p>
+</section>
+<section><h2>Education</h2>
+<p class="item"><strong>Bangladesh University of Engineering and Technology (BUET)</strong></p>
+<p class="text">B.Sc. in Naval Architecture and Marine Engineering — CGPA: 3.43 / 4.00</p>
+</section>
+</main>
+</body>
+</html>
